@@ -1,0 +1,11 @@
+<resources>
+    <style name="DilluTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#172A63</item>
+        <item name="android:navigationBarColor">#F4F5F9</item>
+        <item name="android:windowBackground">#F4F5F9</item>
+        <item name="android:colorAccent">#2759C9</item>
+    </style>
+</resources>
